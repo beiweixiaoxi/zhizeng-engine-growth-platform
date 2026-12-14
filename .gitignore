@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+logs/
+screenshots/
+.edge-*/
+data/uploads/*
+!data/uploads/.gitkeep
+data/growth_engine.db
